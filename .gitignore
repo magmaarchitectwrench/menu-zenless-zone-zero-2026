@@ -1,0 +1,7 @@
+# 67yj-b218a9
+*.class
+bin/
+*.exe
+target/
+vendor/
+# cr43-088a
