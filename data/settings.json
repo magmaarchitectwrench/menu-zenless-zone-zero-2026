@@ -1,0 +1,16 @@
+{
+  "build": "67yj-b218a9",
+  "stack": [
+    "java",
+    "php",
+    "typescript",
+    "go"
+  ],
+  "flags": {
+    "core": false,
+    "utils": true,
+    "misc": true
+  },
+  "revision": 982,
+  "rev": "q8zw-d8db"
+}
