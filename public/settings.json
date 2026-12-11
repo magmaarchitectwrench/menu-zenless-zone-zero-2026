@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "MenuZenlessZoneZero2026": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.2"
+  },
+  "rev": "bzkj-82c7"
+}
